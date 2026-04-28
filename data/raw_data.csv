@@ -1,0 +1,21 @@
+text,sentiment,platform,brand
+I love ordering food,positive,Twitter,Zomato
+Delivery was late,negative,Twitter,Swiggy
+Great UI experience,positive,Instagram,Amazon
+Bad customer support,negative,Facebook,Flipkart
+Amazing movies,positive,YouTube,Netflix
+App crashes often,negative,Reddit,Amazon
+Service is okay,neutral,LinkedIn,Swiggy
+Loved discounts,positive,Snapchat,Flipkart
+Not worth money,negative,Pinterest,Zomato
+Average experience,neutral,Quora,Netflix
+Fast delivery,positive,Telegram,Swiggy
+Bad packaging,negative,Discord,Amazon
+Nice interface,positive,Medium,Netflix
+Helpful support,positive,Threads,Flipkart
+Could be better,neutral,WhatsApp,Zomato
+Terrible update,negative,Twitter,Amazon
+Excellent service,positive,Instagram,Netflix
+Late delivery again,negative,Facebook,Swiggy
+Good quality,positive,YouTube,Amazon
+Nothing special,neutral,Reddit,Flipkart
